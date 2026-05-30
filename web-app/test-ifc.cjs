@@ -1,0 +1,10 @@
+const w = require('web-ifc');
+const types = [
+  'IFCBUILDINGELEMENTPROXY', 'IFCROOF', 'IFCSTAIR', 'IFCSTAIRFLIGHT',
+  'IFCRAILING', 'IFCFURNISHINGELEMENT', 'IFCPLATE', 'IFCMEMBER',
+  'IFCCOVERING', 'IFCFOOTING', 'IFCPILE', 'IFCCURTAINWALL',
+  'IFCSPACE', 'IFCFLOWSEGMENT', 'IFCFLOWTERMINAL', 'IFCFLOWFITTING', 'IFCPROXY'
+];
+for (const t of types) {
+  console.log(t + ':', w[t] !== undefined ? w[t] : 'UNDEFINED');
+}
